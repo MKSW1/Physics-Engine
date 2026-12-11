@@ -362,3 +362,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# 本地构建产物（Makefile / Linux 测试）
+build/
+*.o
+
+# 编辑器
+.vscode/
+.idea/
