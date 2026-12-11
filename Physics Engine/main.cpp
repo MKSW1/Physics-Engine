@@ -23,7 +23,7 @@
 #include "analysis.h"
 #include "physics.h"
 
-#define PE_VERSION "2.0.0"
+#define PE_VERSION "2.0.1"
 
 static void print_banner(void)
 {
