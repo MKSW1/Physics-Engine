@@ -125,11 +125,11 @@ static void draw_velocity(const pe_body *b, pe_real wall_x)
 }
 
 static void draw_block(const pe_body *b, pe_real wall_x, COLORREF face, const wchar_t *label,
-                       const wchar_t *sub, COLORREF sub_color, int small)
+                       const wchar_t *sub, COLORREF sub_color, int is_small)
 {
     int cx = WALL_PX + (int)((b->x - wall_x) * SCALE);
     int half = (int)(b->half_width * SCALE);
-    int h = small ? BLOCK_H : (int)(BLOCK_H * 1.1);
+    int h = is_small ? BLOCK_H : (int)(BLOCK_H * 1.1);
     int l = cx - half, r = cx + half, t = GROUND_Y - h, bt = GROUND_Y;
 
     setfillcolor(face);
@@ -140,7 +140,7 @@ static void draw_block(const pe_body *b, pe_real wall_x, COLORREF face, const wc
     setlinestyle(PS_SOLID, 2, NULL, 0);
     line(l + 2, bt - 2, r - 2, bt - 2);
 
-    if (label) text_center(cx, t + h / 2 - 26, label, RGB(255, 255, 255), small ? 20 : 26, F_NUM);
+    if (label) text_center(cx, t + h / 2 - 26, label, RGB(255, 255, 255), is_small ? 20 : 26, F_NUM);
     if (sub)   text_center(cx, t + h / 2 + 2, sub, sub_color, 16, F_CN);
 }
 

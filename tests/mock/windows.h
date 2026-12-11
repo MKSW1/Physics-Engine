@@ -30,6 +30,7 @@ typedef unsigned long long ULONGLONG;
 #define PS_SOLID 0
 
 unsigned long long GetTickCount64(void);
+DWORD GetTickCount(void);
 void Sleep(DWORD ms);
 int  SetConsoleOutputCP(unsigned cp);
 int  SetConsoleCP(unsigned cp);

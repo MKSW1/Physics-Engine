@@ -57,6 +57,10 @@ unsigned long long GetTickCount64(void)
 {
     return (unsigned long long)((double)clock() * 1000.0 / (double)CLOCKS_PER_SEC);
 }
+DWORD GetTickCount(void)
+{
+    return (DWORD)GetTickCount64();
+}
 void Sleep(DWORD ms)
 {
     (void)ms;   /* 测试环境不做真实等待 */
