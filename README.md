@@ -3,6 +3,7 @@
 </div>
 
 <p align="center">
+  <a href="https://github.com/MKSW1/Physics-Engine/releases"><img src="https://img.shields.io/github/v/release/MKSW1/Physics-Engine?style=for-the-badge&logo=github&logoColor=white&label=Release&color=3EDC9E" alt="Release"></a>
   <img src="https://img.shields.io/badge/tests-150%20passed-3EDC9E?style=for-the-badge&logo=checkmarx&logoColor=white" alt="tests">
   <img src="https://img.shields.io/badge/C-99-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C99">
   <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++17">
